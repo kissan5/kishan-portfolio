@@ -90,7 +90,7 @@ const About = () => (
       <div className="education">
         <span className="education-label">ALSO LEARNING</span>
         <h3>B.Tech, Computer Engineering</h3>
-        <p>RK University, Gujarat · 2021 — 2025 · CGPA 7.54</p>
+        <p>RK University, Gujarat · 2021 — 2025 · CGPA 7.54/10</p>
         <div className="cert-list">
           <span>UX Design Professional · Coursera</span>
           <span>Adobe Illustrator · Coursera</span>
