@@ -9,8 +9,8 @@ const Navbar = ({ theme, onThemeToggle }) => {
     <header className="site-header">
       <nav className="nav-bar" aria-label="Main navigation">
         <a href="#hero" className="nav-logo" onClick={closeMenu} aria-label="Kishan, home">
-          <img src="/logo-mark.png" alt="" aria-hidden="true" />
-          issan<span>.</span>
+          <img src="/logo.svg" alt="" aria-hidden="true" />
+          ishan<span>.</span>
         </a>
         <button
           className={`nav-toggle${menuOpen ? ' is-open' : ''}`}

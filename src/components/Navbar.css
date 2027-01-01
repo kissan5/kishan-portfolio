@@ -20,7 +20,7 @@
 .nav-logo {
   order: 0;
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   flex: none;
   color: var(--ink);
   font: 700 28px/.9 var(--display);
@@ -37,6 +37,7 @@
   width: auto;
   height: 1em;
   flex: none;
+  display: block;
   margin-right: .06em;
 }
 

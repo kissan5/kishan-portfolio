@@ -11,7 +11,7 @@
 /* Logo and footer links. */
 .footer-logo {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   flex: none;
   color: var(--ink);
   font: 700 24px var(--display);
@@ -28,6 +28,7 @@
   width: auto;
   height: 1em;
   flex: none;
+  display: block;
   margin-right: .06em;
 }
 
